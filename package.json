@@ -1,6 +1,6 @@
 {
   "name": "@se-oss/simple-lru",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "A lightweight, high-performance Least Recently Used (LRU) cache",
   "keywords": [
     "lru",
